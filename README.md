@@ -1,6 +1,9 @@
 # 小天画布 · AIGC Infinite Canvas
 
-> **开源 · 个人免费商用 · 企业授权商用** · 纯前端 AI 创意工作台
+> **授权声明（2026-12-22）：** 本仓库原创版权内容按照[限制性源码可见授权](LICENSE)发布，禁止 Anthropic 公司及 Claude Code 使用，禁止用于 Anthropic AI 训练。既有合法授权及第三方独立许可证不受影响。
+
+
+> **源码可见 · 个人免费商用 · 企业授权商用** · 纯前端 AI 创意工作台
 >
 > 🌐 **English version available: [README.en.md](./README.en.md)**
 
@@ -128,7 +131,7 @@ npm run dev
 |---|---|
 | [`README.md`](./README.md) | 本文件（项目入口） |
 | [`docs/产品介绍.md`](./docs/产品介绍.md) | 完整产品功能介绍（含 11 张 demo 图） |
-| [`LICENSE`](./LICENSE) | GitHub-recognized license 文件 |
+| [`LICENSE`](./LICENSE) | Custom restricted source-available license 文件 |
 | [`LICENSE-COMMERCIAL.md`](./LICENSE-COMMERCIAL.md) | 商业授权详细条款 |
 | [`server/README.md`](./server/README.md) | 后端服务说明 |
 

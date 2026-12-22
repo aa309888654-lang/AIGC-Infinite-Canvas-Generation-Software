@@ -1,6 +1,9 @@
 # 小天画布 · AIGC Infinite Canvas
 
-> **Open Source · Free for Personal Commercial Use · Licensed for Enterprise Commercial Use** · A pure-frontend AI creative workbench
+> **License notice (2026-12-22):** Anthropic and Claude Code use, and Anthropic AI training use, are prohibited under the [current restricted source-available license](LICENSE) for copyright-holder-owned original material. Existing valid rights and third-party licenses are unaffected.
+
+
+> **Source-Available · Free for Personal Commercial Use · Licensed for Enterprise Commercial Use** · A pure-frontend AI creative workbench
 
 [![GitHub](https://img.shields.io/badge/GitHub-aa309888654--lang%2FAIGC--Infinite--Canvas--Generation--Software-blue?logo=github)](https://github.com/aa309888654-lang/AIGC-Infinite-Canvas-Generation-Software)
 [![License: Source-Available](https://img.shields.io/badge/license-Source--Available-orange)](#-license)
@@ -126,7 +129,7 @@ The sponsor QR code `qrcode.webp` is open-sourced at the repo root.
 | [`README.en.md`](./README.en.md) | English version (this file) |
 | [`docs/产品介绍.md`](./docs/产品介绍.md) | Chinese product guide (with 11 demo images) |
 | [`docs/INTRODUCTION.md`](./docs/INTRODUCTION.md) | English product guide (with 11 demo images) |
-| [`LICENSE`](./LICENSE) | GitHub-recognized license file |
+| [`LICENSE`](./LICENSE) | Custom restricted source-available license |
 | [`LICENSE-COMMERCIAL.md`](./LICENSE-COMMERCIAL.md) | Detailed commercial license terms |
 | [`server/README.md`](./server/README.md) | Backend service docs |
 
